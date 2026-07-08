@@ -1,0 +1,5 @@
+.env
+dba_backup_system/
+__pycache__/
+*.pyc
+*.log

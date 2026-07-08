@@ -1,0 +1,50 @@
+[
+  {
+    "timestamp": "20260707_224452",
+    "database": "dba_backup_db",
+    "backup_file": "dba_backup_system/dba_backup_db_backup_20260707_224452.sql",
+    "status": "SUCCESS",
+    "file_size_kb": 8.16,
+    "duration_seconds": 0,
+    "started_at": "2026-07-07 22:44:52",
+    "completed_at": "2026-07-07 22:44:53",
+    "error": null,
+    "verified": true
+  },
+  {
+    "timestamp": "20260707_224750",
+    "database": "dba_backup_db",
+    "backup_file": "dba_backup_system/dba_backup_db_backup_20260707_224750.sql",
+    "status": "SUCCESS",
+    "file_size_kb": 8.16,
+    "duration_seconds": 0,
+    "started_at": "2026-07-07 22:47:50",
+    "completed_at": "2026-07-07 22:47:50",
+    "error": null,
+    "verified": true
+  },
+  {
+    "timestamp": "20260707_224758",
+    "database": "dba_backup_db",
+    "backup_file": "dba_backup_system/dba_backup_db_backup_20260707_224758.sql",
+    "status": "SUCCESS",
+    "file_size_kb": 8.16,
+    "duration_seconds": 0,
+    "started_at": "2026-07-07 22:47:58",
+    "completed_at": "2026-07-07 22:47:59",
+    "error": null,
+    "verified": true
+  },
+  {
+    "timestamp": "20260707_224926",
+    "database": "dba_backup_db",
+    "backup_file": "dba_backup_system/dba_backup_db_backup_20260707_224926.sql",
+    "status": "SUCCESS",
+    "file_size_kb": 8.16,
+    "duration_seconds": 0,
+    "started_at": "2026-07-07 22:49:26",
+    "completed_at": "2026-07-07 22:49:26",
+    "error": null,
+    "verified": true
+  }
+]
